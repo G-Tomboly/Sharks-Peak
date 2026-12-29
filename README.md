@@ -1,5 +1,7 @@
 # SharksPeak v3 — FLL Visual Programmer
 
+Ferramenta visual de planejamento de missões para equipes de FIRST LEGO League. A interface permite desenhar trajetórias no tapete, organizar sequências de ação e gerar código Python para Pybricks. O Supabase é usado para autenticação e armazenamento de missões.
+
 ## Arquivos obrigatórios na raiz
 
 ```txt
@@ -18,10 +20,11 @@ projeto/
 3. Publique no Vercel/Render/GitHub Pages.
 4. Teste a URL `/tapete.png`. Se der 404, o tapete não foi enviado para a raiz.
 5. Crie a conta pelo site.
-6. Rode no Supabase, se quiser admin:
+6. Execute o comando abaixo somente no SQL Editor administrativo do seu projeto Supabase, para uma conta autorizada:
 
 ```sql
-select public.set_user_role('tomboly.academico@gmail.com', 'admin');
+-- Substitua pelo e-mail de uma conta administradora autorizada.
+select public.set_user_role('admin@example.com', 'admin');
 ```
 
 ## Funções incluídas
@@ -38,3 +41,7 @@ select public.set_user_role('tomboly.academico@gmail.com', 'admin');
 - Ações: IR_PARA, T, A, GMU, GMD, V e W.
 - Edição de etapa clicando na lista.
 - Geração de código Pybricks.
+
+## Validação de trajetórias
+
+A simulação é uma ferramenta de planejamento. Calibre as dimensões do tapete, confira o ponto zero, valide as unidades e teste o código gerado no robô físico antes de uma missão. Não coloque chaves privadas do Supabase no código do navegador.
